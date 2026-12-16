@@ -13,6 +13,8 @@ import {
   PRIMARY_PHONE,
   SECONDARY_PHONE,
   PRIMARY_WHATSAPP_NUMBER,
+  RESTAURANT_OS_PHONE,
+  RESTAURANT_OS_WHATSAPP_NUMBER,
   getWhatsAppUrl,
   buildContactEnquiryMessage,
   ContactFormData
@@ -20,10 +22,13 @@ import {
 import { useServices } from '../utils/servicesStore';
 import { trackWhatsAppClick, trackConversion } from '../utils/analytics';
 
+const RESTAURANT_OS_OPTION = 'Pehchaan Restaurant OS — Book Free Live Demo';
+
 export const ContactSection: React.FC = () => {
   const [services] = useServices();
 
   const serviceOptions = [
+    RESTAURANT_OS_OPTION,
     ...services.map((s) => `${s.name} (${s.launchPrice})`),
     'Custom Digital Package',
     'General Enquiry / Multiple Services'
@@ -65,6 +70,11 @@ export const ContactSection: React.FC = () => {
     return Object.keys(newErrors).length === 0;
   };
 
+  const getTargetWhatsAppNumber = () =>
+    formData.service === RESTAURANT_OS_OPTION
+      ? RESTAURANT_OS_WHATSAPP_NUMBER
+      : PRIMARY_WHATSAPP_NUMBER;
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
@@ -74,7 +84,7 @@ export const ContactSection: React.FC = () => {
     trackWhatsAppClick('Contact Form WhatsApp', formData.service);
 
     const message = buildContactEnquiryMessage(formData);
-    const whatsappUrl = getWhatsAppUrl(message);
+    const whatsappUrl = getWhatsAppUrl(message, getTargetWhatsAppNumber());
 
     // Open WhatsApp in a new tab
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
@@ -187,6 +197,34 @@ export const ContactSection: React.FC = () => {
                   </div>
                 </div>
 
+                {/* Restaurant OS Demo WhatsApp */}
+                <div className="flex items-start gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-brand-orange/20 flex items-center justify-center shrink-0 text-brand-orange">
+                    <MessageCircle className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-semibold text-brand-orange uppercase tracking-wider">
+                      Restaurant OS Demo &amp; Enquiries
+                    </div>
+                    <a
+                      href={`https://wa.me/${RESTAURANT_OS_WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                        'Hello Pehchaan Digital! I want to get a live demo of Pehchaan Restaurant OS.'
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        trackWhatsAppClick('Contact Section Restaurant OS WhatsApp', 'Pehchaan Restaurant OS')
+                      }
+                      className="text-base font-bold text-white hover:text-brand-orange transition-colors mt-0.5 inline-block"
+                    >
+                      {RESTAURANT_OS_PHONE}
+                    </a>
+                    <div className="text-xs text-slate-300 font-medium mt-0.5">
+                      Dedicated WhatsApp for Restaurant OS demos
+                    </div>
+                  </div>
+                </div>
+
                 {/* Secondary Phone */}
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-sky-400">
@@ -261,7 +299,7 @@ export const ContactSection: React.FC = () => {
                   <p className="text-emerald-700 mt-0.5">
                     Your details have been prefilled. If WhatsApp didn't open automatically,{' '}
                     <a
-                      href={getWhatsAppUrl(buildContactEnquiryMessage(formData))}
+                      href={getWhatsAppUrl(buildContactEnquiryMessage(formData), getTargetWhatsAppNumber())}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="underline font-semibold text-emerald-900 hover:text-emerald-950"

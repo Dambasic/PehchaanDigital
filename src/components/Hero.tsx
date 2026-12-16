@@ -1,11 +1,11 @@
 import React from 'react';
-import { ArrowRight, MessageCircle, CheckCircle2, Sparkles, Globe, TrendingUp, Smartphone } from 'lucide-react';
-import { getWhatsAppUrl, COMMON_MESSAGES } from '../utils/whatsapp';
+import { ArrowRight, MessageCircle, CheckCircle2, Sparkles, Globe, TrendingUp, Smartphone, ArrowUpRight, QrCode } from 'lucide-react';
+import { getWhatsAppUrl, getRestaurantOSWhatsAppUrl, COMMON_MESSAGES } from '../utils/whatsapp';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 export const Hero: React.FC = () => {
   return (
-    <section id="home" className="relative pt-28 pb-16 md:pt-36 md:pb-24 lg:pt-40 lg:pb-32 overflow-hidden bg-gradient-to-b from-white via-brand-soft to-brand-soft">
+    <section id="home" className="relative pt-36 pb-16 md:pt-44 md:pb-24 lg:pt-48 lg:pb-28 overflow-hidden bg-gradient-to-b from-white via-brand-soft to-brand-soft">
       {/* Subtle background glow effect (minimal, non-distracting) */}
       <div className="absolute top-12 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-tr from-brand-orange/5 via-brand-navy/5 to-transparent blur-3xl pointer-events-none -z-10" />
 
@@ -88,6 +88,49 @@ export const Hero: React.FC = () => {
                 Launch Offer
               </span>
               <span>Websites starting from just <strong>₹7,999</strong> for Pune businesses</span>
+            </div>
+
+            {/* Highlighted Flagship Product Banner: Pehchaan Restaurant OS */}
+            <div className="mt-4 bg-white border-2 border-brand-orange/40 rounded-2xl p-4 shadow-soft flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-brand-navy-deep text-brand-orange flex items-center justify-center shrink-0">
+                  <QrCode className="w-5 h-5" />
+                </div>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-brand-orange text-white">
+                      New Launch
+                    </span>
+                    <span className="text-sm font-extrabold text-brand-navy-deep">
+                      Pehchaan Restaurant OS
+                    </span>
+                  </div>
+                  <p className="text-xs text-brand-navy-deep/75 mt-0.5">
+                    QR Menu Ordering, Live Kitchen Display (KDS), Floor Timers &amp; GST POS
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 w-full sm:w-auto shrink-0">
+                <a
+                  href="#restaurant-os"
+                  className="flex-1 sm:flex-none text-center px-3.5 py-2 rounded-xl border border-brand-border hover:border-brand-navy text-brand-navy-deep text-xs font-bold transition-colors"
+                >
+                  Details
+                </a>
+                <a
+                  href={getRestaurantOSWhatsAppUrl(COMMON_MESSAGES.restaurantOSDemo)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackWhatsAppClick('Hero Highlight Card: Restaurant OS Demo', 'Pehchaan Restaurant OS')
+                  }
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-brand-orange hover:bg-brand-orange-hover text-white text-xs font-bold shadow-sm transition-all active:scale-95"
+                >
+                  <span>Get Demo Now</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </div>
 

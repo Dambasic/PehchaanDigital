@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { RestaurantOSSpotlight } from './components/RestaurantOSSpotlight';
 import { TrustIntro } from './components/TrustIntro';
 import { ServicesCatalogue } from './components/ServicesCatalogue';
 import { PricingNote } from './components/PricingNote';
@@ -121,7 +122,10 @@ export const App: React.FC = () => {
         {/* Section 1: Hero */}
         <Hero />
 
-        {/* Section 2: Trust / Introduction */}
+        {/* Section 2: Highlighted Flagship Product — Pehchaan Restaurant OS */}
+        <RestaurantOSSpotlight />
+
+        {/* Section 3: Trust / Introduction */}
         <TrustIntro />
 
         {/* Section 3: Services Catalogue (Launch Offers + WhatsApp CTAs) */}
