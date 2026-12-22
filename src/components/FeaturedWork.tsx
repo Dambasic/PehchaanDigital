@@ -8,7 +8,9 @@ import {
   ArrowUpRight,
   ShieldCheck,
   TrendingUp,
-  MessageCircle
+  MessageCircle,
+  Dumbbell,
+  Crown
 } from 'lucide-react';
 import { getWhatsAppUrl, WHATSAPP_MESSAGES } from '../utils/whatsapp';
 import { trackWhatsAppClick } from '../utils/analytics';
@@ -272,6 +274,239 @@ export const FeaturedWork: React.FC = () => {
               </div>
             </div>
           </div>
+
+          {/* Project 3: Shape Arena — Women's Fitness Club (Website + Admin Studio) */}
+          <div className="flex flex-col bg-brand-soft border border-brand-grey rounded-3xl overflow-hidden hover:border-brand-navy/30 transition-all duration-300 shadow-xs hover:shadow-md group">
+            {/* Mockup Header Preview */}
+            <div className="bg-slate-900 p-4 sm:p-5 border-b border-slate-800">
+              {/* Browser chrome header */}
+              <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+                  <span className="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+                  <span className="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+                </div>
+                <div className="px-3 py-1 rounded-md bg-slate-800/90 text-[11px] font-mono text-amber-300 flex items-center gap-1.5 max-w-[240px] sm:max-w-xs truncate border border-slate-700/60">
+                  <Dumbbell className="w-3 h-3 text-amber-400 shrink-0" />
+                  <span className="truncate">@shapearena.womensclub</span>
+                </div>
+                <div className="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">
+                  Web + CMS
+                </div>
+              </div>
+
+              {/* Visual Website Interface Banner (Black & Gold Theme) */}
+              <div className="bg-gradient-to-br from-[#191610] via-[#111111] to-[#080808] rounded-xl p-5 sm:p-6 text-white border border-amber-500/20 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-40 h-40 bg-amber-400/15 rounded-full blur-2xl pointer-events-none"></div>
+                <div className="relative z-10 flex flex-col justify-between min-h-[140px]">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold uppercase tracking-widest text-amber-400">
+                      Built By Pehchaan Digital
+                    </span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[10px] font-bold">
+                      ● For Women. By Women.
+                    </span>
+                  </div>
+
+                  <div>
+                    <h4 className="text-xl sm:text-2xl font-black text-white tracking-tight">
+                      Shape Arena Women&apos;s Fitness Club
+                    </h4>
+                    <p className="text-xs text-slate-300 mt-1 max-w-sm">
+                      Stay Fit. Stay Healthy. Stay Happy. — Gym, Zumba &amp; Wellness Studio
+                    </p>
+                  </div>
+
+                  <div className="flex items-center gap-2 pt-3 border-t border-white/10 text-[11px] text-slate-300">
+                    <span className="flex items-center gap-1 text-slate-300 font-medium">
+                      <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
+                      Live Admin Studio
+                    </span>
+                    <span>•</span>
+                    <span>Fitness Plans</span>
+                    <span>•</span>
+                    <span>WhatsApp Batches</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Case Study Details */}
+            <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center gap-2 mb-3">
+                  <span className="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider">
+                    Full-Stack Web Platform
+                  </span>
+                  <span className="text-xs font-medium text-slate-500">
+                    Spine Road, PCMC
+                  </span>
+                </div>
+
+                <h3 className="text-xl font-bold text-brand-navy-deep mb-2">
+                  Shape Arena Women&apos;s Fitness Club
+                </h3>
+
+                <p className="text-sm text-slate-600 leading-relaxed mb-6">
+                  Designed and engineered a luxury black-and-gold digital platform for <strong>Shape Arena Women&apos;s Fitness Club</strong>. Features Group Fitness, Gym &amp; Premium membership plans, studio photo galleries, member reviews, and a custom Admin Studio backed by Supabase Postgres &amp; media storage.
+                </p>
+
+                {/* Key Deliverables Provided */}
+                <div className="space-y-2.5 mb-6">
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Luxury black &amp; gold studio UI with interactive facility showcase</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Group Fitness, Gym &amp; Premium membership plan explorer</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Custom Admin Studio with live Supabase config &amp; photo uploads</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Direct WhatsApp batch enquiry &amp; Google Maps studio directions</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Link */}
+              <div className="pt-5 border-t border-brand-grey flex items-center justify-between">
+                <div className="text-xs text-slate-500">
+                  Client: <strong className="text-brand-navy-deep font-semibold">Shape Arena</strong>
+                </div>
+                <a
+                  href={getWhatsAppUrl('Hello Pehchaan Digital! I saw your Shape Arena Women\'s Fitness Club project and would like a similar website for my business.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('Featured Work: Shape Arena Similar Project')}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-black text-amber-300 font-semibold text-xs tracking-wide transition-all shadow-sm active:scale-95 group/link"
+                >
+                  <MessageCircle className="w-3.5 h-3.5" />
+                  <span>Build Similar Site</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Project 4: Hriday Banquet Hall (Luxury Hospitality Website + CMS) */}
+          <div className="flex flex-col bg-brand-soft border border-brand-grey rounded-3xl overflow-hidden hover:border-brand-navy/30 transition-all duration-300 shadow-xs hover:shadow-md group">
+            {/* Mockup Header Preview */}
+            <div className="bg-slate-900 p-4 sm:p-5 border-b border-slate-800">
+              {/* Browser chrome header */}
+              <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+                  <span className="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+                  <span className="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+                </div>
+                <div className="px-3 py-1 rounded-md bg-slate-800/90 text-[11px] font-mono text-amber-200 flex items-center gap-1.5 max-w-[240px] sm:max-w-xs truncate border border-slate-700/60">
+                  <Globe className="w-3 h-3 text-emerald-400 shrink-0" />
+                  <span className="truncate">https://hridaybanquethall.com</span>
+                </div>
+                <div className="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">
+                  Live Site
+                </div>
+              </div>
+
+              {/* Visual Website Interface Banner (Royal Maroon & Champagne Gold Theme) */}
+              <div className="bg-gradient-to-br from-[#5A121F] via-[#3A0A13] to-[#22040A] rounded-xl p-5 sm:p-6 text-white border border-amber-400/20 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-40 h-40 bg-amber-300/15 rounded-full blur-2xl pointer-events-none"></div>
+                <div className="relative z-10 flex flex-col justify-between min-h-[140px]">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold uppercase tracking-widest text-amber-300">
+                      Built By Pehchaan Digital
+                    </span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-400/30 text-[10px] font-bold flex items-center gap-1">
+                      <Crown className="w-2.5 h-2.5" />
+                      Hospitality CMS
+                    </span>
+                  </div>
+
+                  <div>
+                    <h4 className="text-xl sm:text-2xl font-black text-white tracking-tight">
+                      Hriday Banquet Hall
+                    </h4>
+                    <p className="text-xs text-amber-100/80 mt-1 max-w-sm">
+                      Luxury Weddings, Receptions &amp; Grand Celebrations Venue
+                    </p>
+                  </div>
+
+                  <div className="flex items-center gap-2 pt-3 border-t border-white/10 text-[11px] text-amber-100/80">
+                    <span className="flex items-center gap-1 font-medium">
+                      <ShieldCheck className="w-3.5 h-3.5 text-amber-300" />
+                      CMS Admin Portal
+                    </span>
+                    <span>•</span>
+                    <span>Banquet Gallery</span>
+                    <span>•</span>
+                    <span>WhatsApp Quotes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Case Study Details */}
+            <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center gap-2 mb-3">
+                  <span className="px-3 py-1 rounded-full bg-rose-100 text-rose-900 text-xs font-bold uppercase tracking-wider">
+                    Website + CMS Admin
+                  </span>
+                  <span className="text-xs font-medium text-slate-500">
+                    Pimpri-Chinchwad, Pune
+                  </span>
+                </div>
+
+                <h3 className="text-xl font-bold text-brand-navy-deep mb-2">
+                  Hriday Banquet Hall Venue Portal
+                </h3>
+
+                <p className="text-sm text-slate-600 leading-relaxed mb-6">
+                  Crafted a royal maroon-and-champagne-gold hospitality website and full CMS admin dashboard for <strong>Hriday Banquet Hall</strong>. Showcases 8 celebration services, an interactive multi-category photo gallery with lightbox, Google Maps directions, and automated WhatsApp booking enquiries.
+                </p>
+
+                {/* Key Deliverables Provided */}
+                <div className="space-y-2.5 mb-6">
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Royal hospitality UI with multi-category banquet gallery &amp; lightbox</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>8 celebration categories with instant WhatsApp quotation triggers</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Full CMS Admin Dashboard for photos, services &amp; lead tracking</span>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>Local SEO structured schema &amp; Google Maps venue integration</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Link */}
+              <div className="pt-5 border-t border-brand-grey flex items-center justify-between">
+                <div className="text-xs text-slate-500">
+                  Client: <strong className="text-brand-navy-deep font-semibold">Hriday Banquet Hall</strong>
+                </div>
+                <a
+                  href="https://hridaybanquethall.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#5A121F] hover:bg-[#3f0c15] text-white font-semibold text-xs tracking-wide transition-all shadow-sm active:scale-95 group/link"
+                >
+                  <span>Visit hridaybanquethall.com</span>
+                  <ExternalLink className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Section Bottom Conversion Banner */}
@@ -281,7 +516,7 @@ export const FeaturedWork: React.FC = () => {
               Want similar results for your business?
             </h3>
             <p className="text-slate-300 text-sm sm:text-base mb-6 leading-relaxed">
-              Whether you need a high-converting website like Falcon Packwell or active social media marketing like MH14 RTO Patil Enterprises, we build practical solutions tailored for you.
+              From industrial brands like Falcon Packwell and hospitality venues like Hriday Banquet Hall to fitness platforms like Shape Arena and social growth for MH14 RTO, we build practical digital solutions tailored for you.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
