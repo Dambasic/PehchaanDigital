@@ -9,7 +9,6 @@ import {
   ShieldCheck,
   TrendingUp,
   MessageCircle,
-  Dumbbell,
   Crown
 } from 'lucide-react';
 import { getWhatsAppUrl, WHATSAPP_MESSAGES } from '../utils/whatsapp';
@@ -287,11 +286,11 @@ export const FeaturedWork: React.FC = () => {
                   <span className="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
                 </div>
                 <div className="px-3 py-1 rounded-md bg-slate-800/90 text-[11px] font-mono text-amber-300 flex items-center gap-1.5 max-w-[240px] sm:max-w-xs truncate border border-slate-700/60">
-                  <Dumbbell className="w-3 h-3 text-amber-400 shrink-0" />
-                  <span className="truncate">@shapearena.womensclub</span>
+                  <Globe className="w-3 h-3 text-emerald-400 shrink-0" />
+                  <span className="truncate">https://shapearena.in</span>
                 </div>
                 <div className="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">
-                  Web + CMS
+                  Live Site
                 </div>
               </div>
 
@@ -378,15 +377,13 @@ export const FeaturedWork: React.FC = () => {
                   Client: <strong className="text-brand-navy-deep font-semibold">Shape Arena</strong>
                 </div>
                 <a
-                  href={getWhatsAppUrl('Hello Pehchaan Digital! I saw your Shape Arena Women\'s Fitness Club project and would like a similar website for my business.')}
+                  href="https://shapearena.in"
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackWhatsAppClick('Featured Work: Shape Arena Similar Project')}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-black text-amber-300 font-semibold text-xs tracking-wide transition-all shadow-sm active:scale-95 group/link"
                 >
-                  <MessageCircle className="w-3.5 h-3.5" />
-                  <span>Build Similar Site</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
+                  <span>Visit shapearena.in</span>
+                  <ExternalLink className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
                 </a>
               </div>
             </div>
@@ -405,7 +402,7 @@ export const FeaturedWork: React.FC = () => {
                 </div>
                 <div className="px-3 py-1 rounded-md bg-slate-800/90 text-[11px] font-mono text-amber-200 flex items-center gap-1.5 max-w-[240px] sm:max-w-xs truncate border border-slate-700/60">
                   <Globe className="w-3 h-3 text-emerald-400 shrink-0" />
-                  <span className="truncate">https://hridaybanquethall.com</span>
+                  <span className="truncate">https://hridaybanquethall.in</span>
                 </div>
                 <div className="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">
                   Live Site
@@ -496,12 +493,12 @@ export const FeaturedWork: React.FC = () => {
                   Client: <strong className="text-brand-navy-deep font-semibold">Hriday Banquet Hall</strong>
                 </div>
                 <a
-                  href="https://hridaybanquethall.com"
+                  href="https://hridaybanquethall.in"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#5A121F] hover:bg-[#3f0c15] text-white font-semibold text-xs tracking-wide transition-all shadow-sm active:scale-95 group/link"
                 >
-                  <span>Visit hridaybanquethall.com</span>
+                  <span>Visit hridaybanquethall.in</span>
                   <ExternalLink className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
                 </a>
               </div>
